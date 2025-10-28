@@ -1,0 +1,6 @@
+CMD 관리자 모드로 Elasticsearch의 bin폴더에서 elasticsearch.bat 실행
+
+elasticsearch가 켜진걸 확인 후 kibana의 bin 폴더에서 kibana.bat 실행
+
+kibana가 켜진걸 확인 하고 logstash폴더에 conf파일을 만들고 bin폴더에서
+logstash -f *.conf 실행 후 데이터 확인
